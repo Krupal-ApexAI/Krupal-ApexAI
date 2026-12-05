@@ -41,6 +41,10 @@ I enjoy exploring ideas, learning new technologies, and turning interesting conc
 </p>
 
 <p align="center">
+  <img src="assets/activity-overview.svg" alt="Krupal-ApexAI Activity Overview — Contributed repositories and public activity distribution" width="815" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Krupal-ApexAI&theme=tokyonight" alt="Krupal-ApexAI GitHub Contribution Activity Summary" width="815" />
 </p>
 
