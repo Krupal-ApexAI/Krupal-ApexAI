@@ -41,10 +41,6 @@ I enjoy exploring ideas, learning new technologies, and turning interesting conc
 </p>
 
 <p align="center">
-  <img src="assets/activity-overview.svg" alt="Krupal-ApexAI Activity Overview — Contributed repositories and public activity distribution" width="815" />
-</p>
-
-<p align="center">
   <img src="assets/aurora-divider.svg" alt="" width="100%" />
 </p>
 
