@@ -46,18 +46,33 @@ I enjoy exploring ideas, learning new technologies, and turning interesting conc
 
 <h2 align="center">⚡ Technologies & Tools</h2>
 
+## ⚡ Technologies & Tools
+
+<h3 align="center">Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,vite,tailwind,fastapi,sqlite,sklearn,git,github&theme=dark" alt="Python, JavaScript, HTML, CSS, React, Vite, Tailwind CSS, FastAPI, SQLite, Scikit-Learn, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,js" alt="Python, C++, Java, JavaScript" />
+  <br />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
+<h3 align="center">Web Development</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-0B1229?style=flat-square&logo=sqlite&logoColor=35E6F2" alt="SQL" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-0B1229?style=flat-square&logo=sqlalchemy&logoColor=FF4FA3" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Streamlit-0B1229?style=flat-square&logo=streamlit&logoColor=FF4FA3" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/XGBoost-0B1229?style=flat-square&logo=python&logoColor=35E6F2" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Pandas-0B1229?style=flat-square&logo=pandas&logoColor=35E6F2" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Plotly-0B1229?style=flat-square&logo=plotly&logoColor=A78BFA" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Google_Gemini-0B1229?style=flat-square&logo=googlegemini&logoColor=35E6F2" alt="Google Gemini" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,fastapi" alt="HTML5, CSS3, React, Tailwind CSS, FastAPI" />
+  <br />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+<h3 align="center">AI & Data Science</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-Learn" />
+  <br />
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+</p>
+
+<h3 align="center">Databases & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,git,github" alt="PostgreSQL, Git, GitHub" />
 </p>
 
 <p align="center">
