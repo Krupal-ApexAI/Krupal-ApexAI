@@ -37,7 +37,6 @@ I enjoy exploring ideas, learning new technologies, and turning interesting conc
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Krupal-ApexAI&hide_border=true&background=080D1F&stroke=1E2952&ring=35E6F2&fire=FF4FA3&currStreakNum=F1F5FF&sideNums=F1F5FF&currStreakLabel=35E6F2&sideLabels=A78BFA&dates=94A3B8" alt="Krupal-ApexAI GitHub Streak Stats" width="405" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Krupal-ApexAI&show_icons=true&hide_border=true&bg_color=080D1F&title_color=35E6F2&icon_color=A78BFA&text_color=F1F5FF&ring_color=FF4FA3" alt="Krupal-ApexAI GitHub Stats" width="405" />
 </p>
 
 <p align="center">
