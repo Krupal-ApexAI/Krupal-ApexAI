@@ -41,32 +41,7 @@ I enjoy exploring ideas, learning new technologies, and turning interesting conc
 </p>
 
 <p align="center">
-  <img src="assets/activity-overview.svg" alt="Krupal-ApexAI Activity Overview — Contributed repositories and public activity distribution" width="815" />
-</p>
-
-<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Krupal-ApexAI&theme=tokyonight" alt="Krupal-ApexAI GitHub Contribution Activity Summary" width="815" />
-</p>
-
-<p align="center">
-  <img src="assets/aurora-divider.svg" alt="" width="100%" />
-</p>
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-  <a href="https://github.com/Krupal-ApexAI/MediGuard_AI">
-    <img src="assets/project-mediguard.svg" alt="MediGuard_AI — Hospital management platform with FastAPI, React, QR bed tracking, and Gemini AI forecasting" width="405" />
-  </a>
-  <a href="https://github.com/Krupal-ApexAI/CyberNetra">
-    <img src="assets/project-cybernetra.svg" alt="CyberNetra — Smart India Hackathon 2026 predictive threat-intelligence and network anomaly dashboard" width="405" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Krupal-ApexAI/College_Predictor">
-    <img src="assets/project-college-predictor.svg" alt="College_Predictor — Interactive TG EAPCET college admission predictor with Streamlit and Monte Carlo simulation" width="405" />
-  </a>
 </p>
 
 <p align="center">
